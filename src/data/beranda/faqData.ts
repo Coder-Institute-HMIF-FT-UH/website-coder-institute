@@ -7,21 +7,26 @@ export const faqData: FAQ[] = [
   {
     question: 'Apa itu Coder Institute?',
     answer:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin in augue sed urna luctus tincidunt. Nulla facilisi. Vivamus condimentum, purus vel tincidunt pretium, ex mi eleifend sapien, sed interdum elit nisi eget libero. Cras a est at mauris dignissim faucibus. Sed sed turpis sed arcu egestas varius. Suspendisse potenti. Ut at felis vitae neque lacinia mattis in non nisl. Fusce consequat mi vel nunc egestas, vitae efficitur massa convallis. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.',
+      'Coder Institute HMIF FT-UH adalah Unit Kegiatan Mahasiswa dan inkubator talenta digital di lingkup Himpunan Mahasiswa Informatika Fakultas Teknik Universitas Hasanuddin yang berfokus mewadahi mahasiswa untuk belajar, berkolaborasi, dan berkarya di bidang pengembangan perangkat lunak serta teknologi.',
   },
   {
     question: 'Siapa saja yang bisa bergabung di Coder Institute?',
     answer:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.',
+      'Seluruh mahasiswa aktif Departemen Teknik Informatika Fakultas Teknik Universitas Hasanuddin dapat bergabung menjadi anggota melalui kegiatan Open Recruitment yang diselenggarakan pada setiap periode kepengurusan.',
   },
   {
     question: 'Apakah saya perlu memiliki pengalaman coding untuk bergabung?',
     answer:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque eget erat at dui gravida malesuada.',
+      'Tidak perlu! Kelas pengajaran di Coder Institute disusun mulai dari tingkat dasar hingga proyek kolaboratif dengan pendampingan langsung dari mentor tiap divisi, sehingga sangat terbuka bagi pemula yang memiliki semangat belajar.',
+  },
+  {
+    question: 'Divisi apa saja yang tersedia di Coder Institute?',
+    answer:
+      'Coder Institute memiliki 5 divisi pengajaran teknis—yaitu Website, Mobile, UI/UX, Game, dan Internet of Things (IoT)—serta 3 divisi keorganisasian yaitu Hubungan Masyarakat, Publikasi dan Dokumentasi, serta Event dan Kompetisi.',
   },
   {
     question: 'Bagaimana cara mengajukan kerja sama dengan Coder Institute?',
     answer:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin in augue sed urna luctus tincidunt. Nulla facilisi. Vivamus condimentum, purus vel tincidunt pretium, ex mi eleifend sapien, sed interdum elit nisi eget libero. Cras a est at mauris dignissim faucibus. Sed sed turpis sed arcu egestas varius. Suspendisse potenti. Ut at felis vitae neque lacinia mattis in non nisl. Fusce consequat mi vel nunc egestas, vitae efficitur massa convallis. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.',
+      'Pengajuan kerja sama seperti media partner, kolaborasi kegiatan, seminar/workshop, maupun sponsorship dapat menghubungi Divisi Hubungan Masyarakat melalui Direct Message Instagram @coderinstitute atau email coderinstitute.uh@gmail.com.',
   },
 ];

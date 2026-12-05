@@ -28,7 +28,7 @@ const Footer = () => {
                 <h2 className="text-xl font-bold">
                   <span className="text-[#FFB300]">CODER</span> Institute
                 </h2>
-                <p className="text-sm font-medium">HMIF FT-UH 2025</p>
+                <p className="text-sm font-medium">HMIF FT-UH 2026</p>
               </div>
             </div>
             <div className="xs:text-sm mt-6 flex items-start gap-2 text-xs">

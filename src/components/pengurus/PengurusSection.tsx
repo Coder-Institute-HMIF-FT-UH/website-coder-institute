@@ -2,6 +2,7 @@
 
 import { useFilterPengurus } from '@/hooks/pengurus/useFilterPengurus';
 
+import { ArsipPengurusSection } from './ArsipPengurusSection';
 import { FilterPengurus } from './FilterPengurus';
 import { HeadingPengurus } from './HeadingPengurus';
 import { PengurusSectionPerDivision } from './PengurusSectionPerDivision';
@@ -46,6 +47,9 @@ const PengurusSection = () => {
           />
         ))}
       </div>
+
+      {/* Arsip Pengurus 2025 (nama saja tanpa foto) */}
+      <ArsipPengurusSection />
     </div>
   );
 };

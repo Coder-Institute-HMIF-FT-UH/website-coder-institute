@@ -16,7 +16,7 @@ export const HeroSection = () => {
             </h1>
             <h4 className="px-4 text-center font-bold sm:px-10 sm:text-lg md:px-0 lg:text-xl xl:text-2xl">
               HIMPUNAN MAHASISWA INFORMATIKA FAKULTAS TEKNIK UNIVERSITAS
-              HASANUDDIN 2025
+              HASANUDDIN 2026
             </h4>
           </div>
           <Link

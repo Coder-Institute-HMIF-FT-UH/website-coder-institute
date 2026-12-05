@@ -191,6 +191,7 @@ export const PrestasiFilterSection = () => {
               authors={item.authors}
               description={item.description}
               imageUrl={item.imageUrl}
+              imageFit="contain"
             />
           ))}
         </div>

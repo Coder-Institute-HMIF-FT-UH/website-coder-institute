@@ -1,10 +1,9 @@
 import {
+  profilPengurusEventKompetisi,
   profilPengurusGame,
   profilPengurusHumas,
   profilPengurusInti,
   profilPengurusIoT,
-  profilPengurusKompetisi,
-  profilPengurusLogistik,
   profilPengurusMobile,
   profilPengurusPubdok,
   profilPengurusUIUX,
@@ -50,13 +49,13 @@ const PENGURUS_DATA: PengurusDataItem[] = [
     filterKey: 'Game',
   },
   {
-    title: 'Divisi IoT',
+    title: 'Divisi Internet of Things',
     data: profilPengurusIoT,
     id: 'iot',
     filterKey: 'IoT',
   },
   {
-    title: 'Divisi Humas',
+    title: 'Divisi Hubungan Masyarakat',
     data: profilPengurusHumas,
     id: 'humas',
     filterKey: 'Humas',
@@ -68,16 +67,10 @@ const PENGURUS_DATA: PengurusDataItem[] = [
     filterKey: 'Pubdok',
   },
   {
-    title: 'Divisi Logistik',
-    data: profilPengurusLogistik,
-    id: 'logistik',
-    filterKey: 'Logistik',
-  },
-  {
-    title: 'Divisi Kompetisi',
-    data: profilPengurusKompetisi,
-    id: 'kompetisi',
-    filterKey: 'Kompetisi',
+    title: 'Divisi Event dan Kompetisi',
+    data: profilPengurusEventKompetisi,
+    id: 'event-kompetisi',
+    filterKey: 'Event & Kompetisi',
   },
 ];
 
@@ -97,8 +90,7 @@ const filterList = [
   'IoT',
   'Humas',
   'Pubdok',
-  'Logistik',
-  'Kompetisi',
+  'Event & Kompetisi',
 ];
 
 export {

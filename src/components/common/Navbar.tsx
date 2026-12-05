@@ -94,7 +94,7 @@ const Navbar = () => {
                 Institute
               </span>
               <p className="text-[12px] font-medium text-[#151515]">
-                HMIF FT-UH 2025
+                HMIF FT-UH 2026
               </p>
             </div>
           </Link>

@@ -24,9 +24,9 @@ export const PengurusSectionPerDivision: React.FC<
       </h2>
 
       <div className="xsm:grid-cols-2 smd:grid-cols-3 grid grid-cols-1 gap-5 lg:grid-cols-4">
-        {data.map(person => (
+        {data.map((person, index) => (
           <CardPengurus
-            key={person.nama}
+            key={`${id ?? title}-${person.nama}-${index}`}
             fotoUrl={person.fotoUrl}
             nama={person.nama}
             jabatan={person.jabatan}

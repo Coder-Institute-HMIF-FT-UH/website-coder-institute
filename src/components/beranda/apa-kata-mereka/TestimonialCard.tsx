@@ -23,7 +23,7 @@ export const TestimonialCard = ({
             alt={name}
             width={40}
             height={40}
-            className="rounded-full"
+            className="h-10 w-10 flex-shrink-0 rounded-full object-cover object-top"
           />
           <div className="text-left">
             <p className="font-semibold">{name}</p>

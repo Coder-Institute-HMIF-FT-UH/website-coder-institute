@@ -1,46 +1,50 @@
 export const prestasi = [
   {
     id: 1,
-    category: 'Game',
-    title: 'Against The Invaders',
-    authors: 'Aulia Tifani, Firmansyah Jaya Kusuma, dan Tasya Aulia Putri',
+    category: 'Lainnya',
+    title:
+      'Lolos Seleksi Kewirausahaan Mahasiswa Indonesia (KMI) Expo XVII 2026',
+    authors:
+      'Tri Darul Nurul Pratiwi, Muh. Riqbal, Amirah Dinah Awlyani, dan Andi Rosiqah Salsabila (Tim SeCar)',
     description:
-      '“Against The Invaders” adalah permainan edukasi sejarah yang menggabungkan elemen visual novel dengan mekanisme turn-based card. Pemain akan memainkan seorang Sultan Hasanuddin, yaitu pahlawan nasional yang berjuang melawan penjajahan dengan strategi dan kekuatan diplomasi.',
-    imageUrl: '/projek/template.png',
+      'Tim SeCar yang diketuai serta beranggotakan pengurus Coder Institute HMIF FT-UH Periode 2026 berhasil lolos seleksi nasional Kewirausahaan Mahasiswa Indonesia (KMI) Expo XVII 2026 di Universitas Jenderal Soedirman.',
+    imageUrl: '/beranda/prestasi/kmi-expo-xvii-2026.webp',
   },
   {
     id: 2,
-    category: 'Game',
-    title: 'Against The Invaders',
-    authors: 'Aulia Tifani, Firmansyah Jaya Kusuma, dan Tasya Aulia Putri',
+    category: 'IoT',
+    title:
+      'Lolos Seleksi Pekan Ilmiah Mahasiswa Nasional (PIMNAS) 39 Tahun 2026',
+    authors: 'Rifaldi (Tim Oscar PKM-KC)',
     description:
-      '“Against The Invaders” adalah permainan edukasi sejarah yang menggabungkan elemen visual novel dengan mekanisme turn-based card. Pemain akan memainkan seorang Sultan Hasanuddin, yaitu pahlawan nasional yang berjuang melawan penjajahan dengan strategi dan kekuatan diplomasi.',
-    imageUrl: '/projek/template.png',
+      'Rifaldi, Anggota Pengurus Divisi Internet of Things Coder Institute HMIF FT-UH Periode 2026, berhasil lolos seleksi Pekan Ilmiah Mahasiswa Nasional (PIMNAS) 39 Tahun 2026 kategori PKM-KC bersama Tim Oscar di Universitas Diponegoro.',
+    imageUrl: '/beranda/prestasi/pimnas-39-2026.webp',
   },
   {
     id: 3,
-    category: 'Game',
-    title: 'Against The Invaders',
-    authors: 'Aulia Tifani, Firmansyah Jaya Kusuma, dan Tasya Aulia Putri',
+    category: 'UI/UX',
+    title: 'Finalist & Best Case Study Team Compfest 18 Academy',
+    authors: 'Azizah Syahruniatul Mubaraq',
     description:
-      '“Against The Invaders” adalah permainan edukasi sejarah yang menggabungkan elemen visual novel dengan mekanisme turn-based card. Pemain akan memainkan seorang Sultan Hasanuddin, yaitu pahlawan nasional yang berjuang melawan penjajahan dengan strategi dan kekuatan diplomasi.',
-    imageUrl: '/projek/template.png',
+      'Azizah Syahruniatul Mubaraq, Koordinator Divisi Pengajaran UI/UX Coder Institute HMIF FT-UH Periode 2026, meraih penghargaan Finalist & Best Case Study Team pada ajang Compfest 18 Academy.',
+    imageUrl: '/beranda/prestasi/compfest18-academy-2026.webp',
   },
   {
     id: 4,
-    category: 'Game',
-    title: 'Against The Invaders',
-    authors: 'Aulia Tifani, Firmansyah Jaya Kusuma, dan Tasya Aulia Putri',
+    category: 'Website',
+    title: 'Finalist MAPID WebGis Competition 2026',
+    authors: 'Gracia Aurelya dan M. Wildan Humaidi S. Budi (Tim Cerobong Asap)',
     description:
-      '“Against The Invaders” adalah permainan edukasi sejarah yang menggabungkan elemen visual novel dengan mekanisme turn-based card. Pemain akan memainkan seorang Sultan Hasanuddin, yaitu pahlawan nasional yang berjuang melawan penjajahan dengan strategi dan kekuatan diplomasi.',
-    imageUrl: '/projek/template.png',
+      'Gracia Aurelya (Divisi Mobile) dan M. Wildan Humaidi S. Budi (Divisi Website) yang tergabung dalam Tim Cerobong Asap berhasil menjadi Finalis pada ajang MAPID WebGis Competition 2026.',
+    imageUrl: '/beranda/prestasi/mapid-webgis-2026.webp',
   },
 ];
 
 export const prestasiTerbaruKami = {
-  title: 'Nama Kegiatan',
-  creators: 'Pembuat',
+  title: 'Lolos Seleksi Kewirausahaan Mahasiswa Indonesia (KMI) Expo XVII 2026',
+  creators:
+    'Tri Darul Nurul Pratiwi, Muh. Riqbal, Amirah Dinah Awlyani, dan Andi Rosiqah Salsabila (Tim SeCar)',
   description:
-    '“Against The Invader” adalah permainan edukasi sejarah yang menggabungkan elemen visual novel dengan mekanisme turn-based card. Pemain akan memainkan seorang Sultan Hasanuddin, yaitu pahlawan nasional yang mendapat julukan sebagai “Ayam Jantan dari Timur” oleh Belanda karena kegigihannya.',
-  image: '/projek/template.png',
+    'Tim SeCar yang diketuai serta beranggotakan pengurus Coder Institute HMIF FT-UH Periode 2026 berhasil lolos seleksi nasional Kewirausahaan Mahasiswa Indonesia (KMI) Expo XVII 2026 di Universitas Jenderal Soedirman.',
+  image: '/beranda/prestasi/kmi-expo-xvii-2026.webp',
 };

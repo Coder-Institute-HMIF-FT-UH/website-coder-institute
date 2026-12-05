@@ -1,4 +1,4 @@
-type ProfilPengurus = {
+export type ProfilPengurus = {
   fotoUrl: string;
   nama: string;
   jabatan: string;
@@ -6,132 +6,142 @@ type ProfilPengurus = {
 
 const profilPengurusInti: ProfilPengurus[] = [
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Fajri Farid',
+    fotoUrl: '/pengurus/2026/muhammad-ihlasul-amal.jpg',
+    nama: 'Muhammad Ihlasul Amal',
     jabatan: 'Ketua',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Khaerunnisa Nur M.',
+    fotoUrl: '/pengurus/2026/muh-revan-almer-alphared.jpg',
+    nama: 'Muh. Revan Almer Alphared',
     jabatan: 'Wakil Ketua',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Saida Muthia Khadijah',
+    fotoUrl: '/pengurus/2026/tri-darul-nurul-pratiwi.jpg',
+    nama: 'Tri Darul Nurul Pratiwi',
     jabatan: 'Sekretaris',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Novi Yuliyanti',
+    fotoUrl: '/pengurus/2026/nanda-rizky-aulia.jpg',
+    nama: 'Nanda Rizky Aulia',
     jabatan: 'Bendahara',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Nur Febriana Bakri',
+    fotoUrl: '/pengurus/2026/dita-ayodya-al-mira.jpg',
+    nama: 'Dita Ayodya Al Mira',
     jabatan: 'Wakil Bendahara',
   },
 ];
 
 const profilPengurusUIUX: ProfilPengurus[] = [
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Putri Fajar Romadhon',
+    fotoUrl: '/pengurus/2026/azizah-syaruniatul-mubaraq.jpg',
+    nama: 'Azizah Syaruniatul Mubaraq',
     jabatan: 'Koordinator UI/UX',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Evita Vinand Pasche .',
+    fotoUrl: '/pengurus/2026/adelia-fachrani.jpg',
+    nama: 'Adelia Fachrani',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Marsha Carolince',
+    fotoUrl: '/pengurus/2026/aulia-dwinatasha-lubis.jpg',
+    nama: 'Aulia Dwinatasha Lubis',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Angelica Osianto',
+    fotoUrl: '/pengurus/2026/nanda-rizky-aulia.jpg',
+    nama: 'Nanda Rizky Aulia',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Devi Permata Sari Lam',
+    fotoUrl: '/pengurus/2026/reinheart-silalong-alinan.jpg',
+    nama: 'Reinheart Silalong Alinan',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Rebel Leony Dy Agustia',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Andi Muhammad Abigail',
+    fotoUrl: '/pengurus/2026/siti-nurauliya.jpg',
+    nama: 'Siti Nurauliya',
     jabatan: 'Anggota',
   },
 ];
 
 const profilPengurusWebsite: ProfilPengurus[] = [
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Ramadhani',
+    fotoUrl: '/pengurus/2026/efraim-imanuel-parasak.jpg',
+    nama: 'Efraim Imanuel Parasak',
     jabatan: 'Koordinator Website',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Andi Ghaniyatera',
+    fotoUrl: '/pengurus/2026/chelsea-elysia-chandean.jpg',
+    nama: 'Chelsea Elysia Chandean',
     jabatan: 'Anggota',
   },
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Nayla Aprillandita',
+    nama: 'Hanzalahnur Solikhin',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/muh-yusuf-maruf.jpg',
+    nama: 'Muh Yusuf Ma’Ruf',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/m-wildan-humaidi-s-budi.jpg',
+    nama: 'M. Wildan Humaidi S. Budi',
     jabatan: 'Anggota',
   },
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Nur Febriana Bakri',
+    nama: 'Sabrun Rifqi Ahmad',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Saida Muthia Khadijah',
+    fotoUrl: '/pengurus/2026/muh-nadhiftamma-ayatillah-a-p.jpg',
+    nama: 'Muh. Nadhiftamma Ayatillah A.P.',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Admiral Zuhdi',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Fadhil Alrifa Saputra',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Fajri Farid',
+    fotoUrl: '/pengurus/2026/muhammad-ihlasul-amal.jpg',
+    nama: 'Muhammad Ihlasul Amal',
     jabatan: 'Anggota',
   },
 ];
 
 const profilPengurusMobile: ProfilPengurus[] = [
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Irgyansyah Ahmad Fahrezy',
+    fotoUrl: '/pengurus/2026/ahmad-faizur-rahman.jpg',
+    nama: 'Ahmad Faizur Rahman',
     jabatan: 'Koordinator Mobile',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Amrullah',
+    fotoUrl: '/pengurus/2026/dita-ayodya-al-mira.jpg',
+    nama: 'Dita Ayodya Al Mira',
     jabatan: 'Anggota',
   },
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Achmad Zidan Al-Ashar',
+    nama: 'Gracia Aurelya',
     jabatan: 'Anggota',
   },
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Arya Gunavaro Goberto',
+    nama: 'Muhammad Zaky Syahfadil Asshidiq',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/template.png',
+    nama: 'Muhammad Faiq Fadhlul Aziz',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/muh-naufal-aisy-afrah-bidja.jpg',
+    nama: 'Muh. Naufal Aisy Afrah Bidja',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/template.png',
+    nama: 'Nadiah Alya Khirani',
     jabatan: 'Anggota',
   },
 ];
@@ -139,198 +149,189 @@ const profilPengurusMobile: ProfilPengurus[] = [
 const profilPengurusGame: ProfilPengurus[] = [
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Rahmatullah S.',
+    nama: 'Muh. Riqbal',
     jabatan: 'Koordinator Game',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muhammad Zarrar A.F.',
+    fotoUrl: '/pengurus/2026/cristiko-esteranto.jpg',
+    nama: 'Cristiko Esteranto',
     jabatan: 'Anggota',
   },
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Nurul Arisah Hidayatullah',
+    nama: 'Intan',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Zahrah Adyzah',
+    fotoUrl: '/pengurus/2026/muhammad-nazwar.jpg',
+    nama: 'Muhammad Nazwar',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Syifa Fathiyah Safrudin',
+    fotoUrl: '/pengurus/2026/reyvandi-panca-ragly.jpg',
+    nama: 'Reyvandi Panca Ragly',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Khaerunnisa Nur M.',
+    fotoUrl: '/pengurus/2026/raya-definza-nur.jpg',
+    nama: 'Raya Definza Nur',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/tri-darul-nurul-pratiwi.jpg',
+    nama: 'Tri Darul Nurul Pratiwi',
     jabatan: 'Anggota',
   },
 ];
 
 const profilPengurusIoT: ProfilPengurus[] = [
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Adnan Anan',
+    fotoUrl: '/pengurus/2026/muhammad-rhiza-arrazi.jpg',
+    nama: 'Muhammad Rhiza Arrazi',
     jabatan: 'Koordinator IoT',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Fatrisio Juswan Karaya',
+    fotoUrl: '/pengurus/2026/ainun-jariah.jpg',
+    nama: 'Ainun Jariah',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/imtyas-qanita-rahman.jpg',
+    nama: 'Imtyas Qanita Rahman',
     jabatan: 'Anggota',
   },
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Muhammad Rizqullah A.',
+    nama: 'M. Yusuf Irawan Aksa',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Mutiah Arinil Fayza Nusar',
+    fotoUrl: '/pengurus/2026/priskalyanawati-allorerung.jpg',
+    nama: 'Priskalyanawati Allorerung',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/rifaldi.jpg',
+    nama: 'Rifaldi',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/wilcky-variel-suanda.jpg',
+    nama: 'Wilcky Variel Suanda',
     jabatan: 'Anggota',
   },
 ];
 
 const profilPengurusHumas: ProfilPengurus[] = [
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Amanda Tarina Allo Bunga`',
+    fotoUrl: '/pengurus/2026/annisa-ayu-anggraini.jpg',
+    nama: 'Annisa Ayu Anggraini',
     jabatan: 'Koordinator Humas',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Pyta Nur Chumairah',
+    fotoUrl: '/pengurus/2026/anisa-sri-rejeki-pobela.jpg',
+    nama: 'Anisa Sri Rejeki Pobela',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/mutiara.jpg',
+    nama: 'Mutiara',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/muh-fauzan-dwi-riyan.jpg',
+    nama: 'Muh. Fauzan Dwi Riyan',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/winny-gracia-tandipada.jpg',
+    nama: 'Winny Gracia Tandipada',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/ahmad-nur-alim.jpg',
+    nama: 'Ahmad Nur Alim',
     jabatan: 'Anggota',
   },
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Kaisya Anindya Callista P.',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Meilany Olyvia Rosari',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Gemilang Nugraha I.',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Nafis Asalavfaliq Aswad',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muhammad Fadhil Hilmy',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Adrian',
+    nama: 'Andi Muh. Daffa’ Dermawan',
     jabatan: 'Anggota',
   },
 ];
 
 const profilPengurusPubdok: ProfilPengurus[] = [
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Ikrar Gempur Tirani',
+    fotoUrl: '/pengurus/2026/zilfany-nur-aathifah.jpg',
+    nama: "Zilfany Nur A'Athifah",
     jabatan: 'Koordinator Pubdok',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Al Haritsa',
+    fotoUrl: '/pengurus/2026/muh-anamullah-a.jpg',
+    nama: 'Muh. An’amullah A',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/nurul-fauziah-mustafa.jpg',
+    nama: 'Nurul Fauziah Mustafa',
     jabatan: 'Anggota',
   },
   {
     fotoUrl: '/pengurus/template.png',
-    nama: 'Muhammad Irgi Abayl M.',
+    nama: 'Nadya Kezia Goergina Shallom Toban',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Balqanza Aryandi Datu H.',
+    fotoUrl: '/pengurus/2026/raja-afraddiaz-irluvni-duse.jpg',
+    nama: 'Raja Afraddiaz Irluvni Duse',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: "Atha'urrahman",
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Nabila Salsabila Akbar S.',
-    jabatan: 'Anggota',
-  },
-];
-
-const profilPengurusLogistik: ProfilPengurus[] = [
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Ilham Yusal',
-    jabatan: 'Koordinator Logis',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Eka Apriandi',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muhammad Alif Anshar',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Waliyyu Fadhlan F.',
-    jabatan: 'Anggota',
-  },
-  {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Moh. Bayu R.M.Bonde',
+    fotoUrl: '/pengurus/2026/annisa-latifa-alquraini.jpg',
+    nama: 'Annisa Latifa Alquraini',
     jabatan: 'Anggota',
   },
 ];
 
-const profilPengurusKompetisi: ProfilPengurus[] = [
+const profilPengurusEventKompetisi: ProfilPengurus[] = [
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Zulfahmi',
-    jabatan: 'Koordinator Logis',
+    fotoUrl: '/pengurus/2026/muthiah-annisa-masri.jpg',
+    nama: 'Muthiah Annisa Masri',
+    jabatan: 'Koordinator Event & Kompetisi',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Muh. Abil Al Arqam',
+    fotoUrl: '/pengurus/2026/amirah-dinah-awlyani.jpg',
+    nama: 'Amirah Dinah Awlyani',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'King Ahmad Ilyas',
+    fotoUrl: '/pengurus/2026/andi-rosiqah-salsabila.jpg',
+    nama: 'Andi Rosiqah Salsabila',
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Ahmad Fiqri Nawwaf',
+    fotoUrl: '/pengurus/2026/elok-humairo.jpg',
+    nama: "Elok Humairo'",
     jabatan: 'Anggota',
   },
   {
-    fotoUrl: '/pengurus/template.png',
-    nama: 'Nurul Arisah Hidayatullah',
+    fotoUrl: '/pengurus/2026/nabila-azzahra.jpg',
+    nama: 'Nabila Azzahra',
+    jabatan: 'Anggota',
+  },
+  {
+    fotoUrl: '/pengurus/2026/zalsabila-tun-nuraodiah-nurdin.jpg',
+    nama: 'Zalsabila Tun Nuraodiah Nurdin',
     jabatan: 'Anggota',
   },
 ];
 
 export {
+  profilPengurusEventKompetisi,
   profilPengurusGame,
   profilPengurusHumas,
   profilPengurusInti,
   profilPengurusIoT,
-  profilPengurusKompetisi,
-  profilPengurusLogistik,
   profilPengurusMobile,
   profilPengurusPubdok,
   profilPengurusUIUX,

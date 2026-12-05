@@ -33,7 +33,7 @@ export const FAQItem = ({ item, isOpen, onClick }: FAQItemProps) => {
 
       <div
         className={`overflow-hidden transition-all duration-300 ease-in-out ${
-          isOpen ? 'mt-3 max-h-40' : 'max-h-0'
+          isOpen ? 'mt-3 max-h-96' : 'max-h-0'
         }`}
       >
         <p className="text-sm sm:text-base">{item.answer}</p>

@@ -7,6 +7,7 @@ interface CardProps {
   authors: string;
   description: string;
   imageUrl: string;
+  imageFit?: 'cover' | 'contain';
 }
 
 export const Card = ({
@@ -15,17 +16,20 @@ export const Card = ({
   authors,
   description,
   imageUrl,
+  imageFit = 'cover',
 }: CardProps) => {
   return (
     <div className="w-full overflow-hidden rounded-[24px] border border-[#FFC343] bg-[#FFF7ED] p-5 shadow-sm">
       {/* Thumbnail */}
-      <div className="mb-4 overflow-hidden rounded-[20px]">
+      <div
+        className={`mb-4 overflow-hidden rounded-[20px] ${imageFit === 'contain' ? 'bg-[#FFF2D6]' : ''}`}
+      >
         <div className="relative aspect-[8/5] w-full">
           <Image
             src={imageUrl}
             alt={title}
             fill
-            className="rounded-[20px] object-cover"
+            className={`rounded-[20px] ${imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
             sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
           />
         </div>
